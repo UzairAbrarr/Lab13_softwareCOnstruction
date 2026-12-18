@@ -1,0 +1,12 @@
+SCREENSHOT CHECKLIST (also marked inside the code and the Word report)
+1  Eclipse Package Explorer showing the ps2 project (src/graph, test/graph)
+2  GraphInstanceTest.java - testing strategy + some tests
+3  GraphStaticTest - JUnit green bar
+4  ConcreteEdgesGraph.java - code
+5  Edge class - code
+6  ConcreteVerticesGraph.java - code
+7  Vertex class - code
+8  ConcreteEdgesGraphTest - JUnit green bar
+9  ConcreteVerticesGraphTest - JUnit green bar
+10 Run all tests in the project (Run As > JUnit Test on the test folder) - green bar
+11 GitHub repository page showing the pushed project (paste the Git link too)
